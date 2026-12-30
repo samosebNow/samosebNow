@@ -39,7 +39,10 @@ I'm interested in exploring data, uncovering patterns, building analytical solut
 
 ### Machine Learning & Statistics
 
-\<p>   \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" height="28" alt="Scikit-learn" />   \<img src="[https://img.shields.io/badge/Statistics-4479A1?style=for-the-badge](https://img.shields.io/badge/Statistics-4479A1?style=for-the-badge)" height="28" alt="Statistics" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" height="28" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/Statistics-4479A1?style=for-the-badge" height="28" alt="Statistics" />
+</p>
 
 ### Development Tools & Platforms
 
