@@ -109,18 +109,18 @@ My goal is to build solutions that are not only technically sound but also usefu
 
 I'm open to connecting with data professionals, collaborating on meaningful projects, and exploring opportunities where analytical thinking and data-driven problem-solving create value.
 
-\<p align="left">
-&#x20; \<a href="YOUR_LINKEDIN_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:YOUR_EMAIL">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />
-&#x20; \</a>
-\</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/samwel-samwel/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>Turning data into understanding, and understanding into better decisions.\</i>
-\</p>
+<p align="center">
+  <i>Turning data into understanding, and understanding into better decisions.</i>
+</p>
 
