@@ -30,12 +30,12 @@ I'm interested in exploring data, uncovering patterns, building analytical solut
 
 ### Data Analysis & Visualization
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" height="45" alt="MySQL" />
-&#x20; \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" height="28" alt="Power BI" />
-&#x20; \<img src="[https://skillicons.dev/icons?i=numpy](https://skillicons.dev/icons?i=numpy)" height="45" alt="NumPy" />
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" height="28" alt="Pandas" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" height="45" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" height="28" alt="Power BI" />
+  <img src="https://skillicons.dev/icons?i=numpy" height="45" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="28" alt="Pandas" />
+</p>
 
 ### Machine Learning & Statistics
 
