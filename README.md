@@ -46,9 +46,9 @@ I'm interested in exploring data, uncovering patterns, building analytical solut
 
 ### Development Tools & Platforms
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,jupyter](https://skillicons.dev/icons?i=git,github,vscode,jupyter)" height="45" alt="Development tools" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" height="45" alt="Git, GitHub, VS Code and Jupyter" />
+</p>
 
 ---
 
