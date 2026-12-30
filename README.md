@@ -24,7 +24,9 @@ I'm interested in exploring data, uncovering patterns, building analytical solut
 
 ### Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="45" alt="Python" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=python" height="45" alt="Python" />
+</p>
 
 ### Data Analysis & Visualization
 
